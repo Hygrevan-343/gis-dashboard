@@ -1,0 +1,25 @@
+{
+  "name": "gis-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "build:css": "tailwindcss -i ./src/input.css -o ./public/css/app.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./public/css/app.css --watch"
+  },
+  "dependencies": {
+    "@protomaps/basemaps": "*",
+    "dotenv": "^17.4.2",
+    "express": "*",
+    "lucide": "*",
+    "maplibre-gl": "*",
+    "pg": "*",
+    "pmtiles": "*",
+    "sortablejs": "*",
+    "split.js": "*",
+    "tippy.js": "*"
+  },
+  "devDependencies": {
+    "tailwindcss": "*"
+  }
+}

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GIS Dashboard</title>
+
+    <link rel="stylesheet" href="/vendor/maplibre-gl/maplibre-gl.css" />
+    <link rel="stylesheet" href="./css/app.css" />
+    <link rel="icon" href="data:,">
+  </head>
+
+  <body>
+    <div id="app" class="flex h-screen w-screen overflow-hidden bg-slate-100 p-3">
+
+      <!-- SIDEBAR -->
+      <aside
+        id="sidebar"
+        class="flex min-h-0 min-w-[320px] flex-col gap-3 pr-3"
+      >
+
+        <!-- BASEMAP -->
+        <section class="panel">
+          <div class="panel-header">
+            <h2 class="text-sm font-semibold uppercase tracking-[0.2em] text-slate-700">
+              Basemap
+            </h2>
+          </div>
+
+          <div class="panel-body">
+            <select
+              id="basemap-select"
+              class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-slate-400 focus:ring-2 focus:ring-slate-200"
+            >
+              <option selected>Loading basemaps...</option>
+            </select>
+          </div>
+        </section>
+
+        <!-- LAYERS -->
+        <section class="panel flex-1 min-h-0">
+          <div class="panel-header">
+            <h2 class="text-sm font-semibold uppercase tracking-[0.2em] text-slate-700">
+              Layers
+            </h2>
+
+            <span class="text-xs text-slate-500">
+              Drag to reorder
+            </span>
+          </div>
+
+          <div class="panel-body">
+            <ul id="layer-list" class="space-y-3"></ul>
+          </div>
+        </section>
+
+        <!-- LEGEND -->
+        <section class="panel h-[220px] min-h-[220px] overflow-hidden">
+          <div class="panel-header">
+            <h2 class="text-sm font-semibold uppercase tracking-[0.2em] text-slate-700">
+              Legend
+            </h2>
+          </div>
+
+          <div
+            id="legend"
+            class="legend-panel-body space-y-1"
+          ></div>
+        </section>
+
+      </aside>
+
+      <!-- MAP -->
+      <main
+        id="map-pane"
+        class="map-shell min-w-0 ml-3"
+      >
+        <!-- Placeholder shown before map initializes -->
+        <div class="map-placeholder">
+          <div class="px-6">
+            <p class="text-4xl font-semibold tracking-wide text-slate-300">
+              Map Area
+            </p>
+
+            <p class="mt-3 text-sm text-slate-500">
+              Protomaps basemap with PostGIS overlays.
+            </p>
+          </div>
+        </div>
+
+
+    <!-- Libraries -->
+    <script defer src="/vendor/maplibre-gl/maplibre-gl.js"></script>
+    <script defer src="/vendor/pmtiles/pmtiles.js"></script>
+    <script defer src="/vendor/protomaps-basemaps/basemaps.js"></script>
+
+    <script defer src="/vendor/split.js/split.min.js"></script>
+    <script defer src="/vendor/sortablejs/Sortable.min.js"></script>
+
+    <script defer src="/vendor/lucide/lucide.min.js"></script>
+
+    <!-- App -->
+    <script defer src="./js/app.js"></script>
+  </body>
+</html>
