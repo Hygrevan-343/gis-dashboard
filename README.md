@@ -2,6 +2,9 @@
 
 A modern, interactive Geographic Information System (GIS) dashboard for visualizing and managing geospatial data. Built with Node.js, Express, and MapLibre GL for dynamic map rendering.
 
+<img width="875" height="500" alt="image" src="https://github.com/user-attachments/assets/db3745fc-55ca-49e2-9c57-c4aea3bc7275" />
+
+
 ## Overview
 
 This project provides a web-based GIS dashboard that allows users to:
